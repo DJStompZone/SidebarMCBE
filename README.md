@@ -5,7 +5,7 @@
 			<img src="https://github.com/DeathAruban/Sidebar-Mcbe/blob/main/img/sidebar.png" loading="eager" />
 		</picture>
 	</a><br>
-	<b>Texture Sidebar+ from maximum scoreboard customization for servers, realms and vanilla worlds 1.20.60</b>
+	<b>Texture Sidebar+ from maximum scoreboard customization for servers dedicated, realms and vanilla worlds 1.20.60</b>
 </p>
 
 <p align="center">
