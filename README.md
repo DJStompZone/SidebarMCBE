@@ -1,8 +1,8 @@
 <p align="center">
      <a href="https://github.com/DeathAruban/Sidebar-Mcbe">
 		<picture>
-			<source srcset="https://github.com/DeathAruban/Sidebar-Mcbe/blob/main/logo/sidebar.png" media="(prefers-color-scheme: dark)">
-			<img src="https://github.com/DeathAruban/Sidebar-Mcbe/blob/main/logo/sidebar.png" loading="eager" />
+			<source srcset="https://github.com/DeathAruban/Sidebar-Mcbe/blob/main/img/sidebar.png" media="(prefers-color-scheme: dark)">
+			<img src="https://github.com/DeathAruban/Sidebar-Mcbe/blob/main/img/sidebar.png" loading="eager" />
 		</picture>
 	</a><br>
 	<b>Texture Sidebar+ from maximum scoreboard customization for servers, realms and vanilla worlds 1.20.60</b>
