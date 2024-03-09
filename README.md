@@ -59,27 +59,6 @@
 | Xbox x/s   | :white_check_mark: |
 | Switch | :white_check_mark:  |
 
-## Server Client support
-
-| Device | Supported   |
-| ------- | ------------------   |
-| Pocketmine | :white_check_mark:  |
-| Nukkit  | :white_check_mark:  |
-| LiteLoader  |  :white_check_mark: |
-| BedrockPowder  | :white_check_mark: |
-| MiNET  | :white_check_mark: |
-| Podrum | :white_check_mark:  |
-| DragonFly | :white_check_mark:  |
-| JukeBoxMC | :white_check_mark:  |
-| BDSX | :white_check_mark:  |
-| BlueBird | :white_check_mark:  |
-| GreenFrogMCBE | :white_check_mark:  |
-| Netrex | :white_check_mark:  |
-| SteadFast2 | :white_check_mark:  |
-| LiteCore | :white_check_mark:  |
-| EskoBE | :white_check_mark:  |
-| PieMC | :white_check_mark:  |
-
 # How does it work
 via the titleraw command your custom sidebar will appear
 ```json5
