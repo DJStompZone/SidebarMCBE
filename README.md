@@ -2,7 +2,7 @@
      <a href="https://github.com/DeathAruban/Sidebar-Mcbe">
 		<picture>
 			<source srcset="https://github.com/DeathAruban/Sidebar-Mcbe/blob/main/img/sidebar.png" media="(prefers-color-scheme: dark)">
-			<img src="https://github.com/DeathAruban/Sidebar-Mcbe/blob/main/img/sidebar.png" loading="eager" />
+			<img src="https://github.com/DeathAruban/Vanilla-Shears/blob/main/img/title.png" loading="eager" />
 		</picture>
 	</a><br>
 	<b>Texture Sidebar+ from maximum scoreboard customization for servers dedicated, realms and vanilla worlds 1.20.71</b>
